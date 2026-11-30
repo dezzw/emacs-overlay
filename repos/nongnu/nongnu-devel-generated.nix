@@ -2828,10 +2828,10 @@
     elpaBuild {
       pname = "gptel";
       ename = "gptel";
-      version = "0.9.9.6.0.20261121.49";
+      version = "0.9.9.6.0.20261129.51";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261121.49.tar";
-        sha256 = "1wh99aaki1cggv0n1yfyzmi6kkj8y0awlsb7nn8iy8jnrpj97qxw";
+        url = "https://elpa.nongnu.org/nongnu-devel/gptel-0.9.9.6.0.20261129.51.tar";
+        sha256 = "0gpzhibjgzsshg1x82bznggp11ilr9z3xc4wr4cs5sr9xy2biq66";
       };
       packageRequires = [
         compat
@@ -4900,10 +4900,10 @@
     elpaBuild {
       pname = "project-nix-store";
       ename = "project-nix-store";
-      version = "0.13.0.0.20261119.9";
+      version = "0.13.0.0.20261130.10";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261119.9.tar";
-        sha256 = "1wfy4yfng6fk0pz2b2dl2gpzn4gc0w2zlhlpk2i0f2580inw2nf3";
+        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261130.10.tar";
+        sha256 = "0rlllrqdx8dddxnl93x5qpgi3wkwwh2lk1dl0gm138as60kgd192";
       };
       packageRequires = [ ];
       meta = {
@@ -5671,10 +5671,10 @@
     elpaBuild {
       pname = "subed";
       ename = "subed";
-      version = "1.5.5.0.20261126.8";
+      version = "1.5.5.0.20261129.9";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.5.0.20261126.8.tar";
-        sha256 = "0126lxir89w3laswr7275daw2zpvfvy28m6pyfz4y6370java5si";
+        url = "https://elpa.nongnu.org/nongnu-devel/subed-1.5.5.0.20261129.9.tar";
+        sha256 = "1q2cgaj8ckkxf55hblajz0kd4hqx0xj8s8f7fyglnflwm3fb5gwb";
       };
       packageRequires = [ ];
       meta = {

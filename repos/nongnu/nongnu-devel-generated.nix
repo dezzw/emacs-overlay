@@ -589,10 +589,10 @@
     elpaBuild {
       pname = "casual";
       ename = "casual";
-      version = "3.1.0.0.20261111.0";
+      version = "3.2.0.0.20261130.0";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/casual-3.1.0.0.20261111.0.tar";
-        sha256 = "0w8d3ggiy64msz2z343ygb8jfc4zpw7w54j467ba5m19cbh0z598";
+        url = "https://elpa.nongnu.org/nongnu-devel/casual-3.2.0.0.20261130.0.tar";
+        sha256 = "1skqvgx23v0vd2ixiahnx1wlrp0ffv187zdjzlbsacf9smkp2ff2";
       };
       packageRequires = [
         csv-mode
@@ -3830,10 +3830,10 @@
     elpaBuild {
       pname = "magit";
       ename = "magit";
-      version = "4.7.2.0.20261121.7";
+      version = "4.7.2.0.20261130.8";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261121.7.tar";
-        sha256 = "1bm50c997r5cwgzm0qwvqb2d474w4d4c8igd0wsdbpndywxl5jxc";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-4.7.2.0.20261130.8.tar";
+        sha256 = "0qdlly1a6khbsfb7j5rxbvn1rcvdwp8f249cymls44ndn2mfg6xn";
       };
       packageRequires = [
         compat
@@ -3863,10 +3863,10 @@
     elpaBuild {
       pname = "magit-section";
       ename = "magit-section";
-      version = "4.7.2.0.20261121.7";
+      version = "4.7.2.0.20261130.8";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261121.7.tar";
-        sha256 = "068v5qn6c1k7dziwcvapgwhvb31lk0q7s3bh28jagfn3s171mmpl";
+        url = "https://elpa.nongnu.org/nongnu-devel/magit-section-4.7.2.0.20261130.8.tar";
+        sha256 = "1vg0icik9mkvm4c231lzhkixlns9pbslb3l9bl6g59lb14icqjvl";
       };
       packageRequires = [
         compat
@@ -4900,10 +4900,10 @@
     elpaBuild {
       pname = "project-nix-store";
       ename = "project-nix-store";
-      version = "0.13.0.0.20261130.10";
+      version = "0.13.0.0.20261201.11";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261130.10.tar";
-        sha256 = "0rlllrqdx8dddxnl93x5qpgi3wkwwh2lk1dl0gm138as60kgd192";
+        url = "https://elpa.nongnu.org/nongnu-devel/project-nix-store-0.13.0.0.20261201.11.tar";
+        sha256 = "1ag1v8apglsrip628hiipnw0ll9r3vz8rrxhysh0dxf8kd64ygzq";
       };
       packageRequires = [ ];
       meta = {
@@ -4943,10 +4943,10 @@
     elpaBuild {
       pname = "projectile";
       ename = "projectile";
-      version = "3.6.0snapshot0.20261129.0";
+      version = "3.6.0snapshot0.20261130.1";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261129.0.tar";
-        sha256 = "0zahn5s04fchs97ijllb7fnfl804gvns19xlvvjjnk6cmrrwg7ib";
+        url = "https://elpa.nongnu.org/nongnu-devel/projectile-3.6.0snapshot0.20261130.1.tar";
+        sha256 = "1x10hny3f3byzbgzza37lkwqlgkbwnjplwj3h7v4200bmgc6kvyv";
       };
       packageRequires = [ compat ];
       meta = {
@@ -4964,10 +4964,10 @@
     elpaBuild {
       pname = "proof-general";
       ename = "proof-general";
-      version = "4.6snapshot0.20261129.446";
+      version = "4.6snapshot0.20261130.448";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261129.446.tar";
-        sha256 = "013p0p79hv2nhrqyi6zavspl5xwb0afkf2rin5q3c8jldqkgcmwl";
+        url = "https://elpa.nongnu.org/nongnu-devel/proof-general-4.6snapshot0.20261130.448.tar";
+        sha256 = "09fv5dh8rfraljag8mp3q964ypx25a470pjvwjhhw85hdcdwsc31";
       };
       packageRequires = [ ];
       meta = {
@@ -6407,10 +6407,10 @@
     elpaBuild {
       pname = "with-editor";
       ename = "with-editor";
-      version = "3.6.0.0.20261109.2";
+      version = "3.6.0.0.20261130.3";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.6.0.0.20261109.2.tar";
-        sha256 = "1ml1kppr5q0wxaka5vicxgmzjgk2zrsvpi2sabwaazjhhp0gsim2";
+        url = "https://elpa.nongnu.org/nongnu-devel/with-editor-3.6.0.0.20261130.3.tar";
+        sha256 = "1srx7d0hd2d7b0xnpi7mh4mg72vy4x6770rayialy98dqcffdgf7";
       };
       packageRequires = [
         compat

@@ -75679,16 +75679,16 @@
   "repo": "Deducteam/lambdapi",
   "unstable": {
    "version": [
-    20261202,
-    1808
+    20261204,
+    1035
    ],
    "deps": [
     "eglot",
     "highlight",
     "math-symbol-lists"
    ],
-   "commit": "853c5707e7a0175374f2a3982e285d984acac27b",
-   "sha256": "0ybpf1kpyzpnvkgrh847klzhxqq8sbir17nds4w0kg45a8s96ny2"
+   "commit": "fe799f70bcfc08fa52c4922837249163029ed89a",
+   "sha256": "14j040mmmbjklfm3fsyz76lassf3fll8qgxpszxlzim0kb9lbaf4"
   },
   "stable": {
    "version": [
@@ -82244,16 +82244,16 @@
   "repo": "hrishikeshs/magnus",
   "unstable": {
    "version": [
-    20261112,
-    937
+    20261204,
+    1115
    ],
    "deps": [
     "magit-section",
     "transient",
     "vterm"
    ],
-   "commit": "38c70884b9a4ff6e5ab45f2dfd84335508e077ff",
-   "sha256": "1nq8dhy3yk7jwi3srximhm5hp5b8i8hkarn6sq7lwklqbgg24x50"
+   "commit": "7c7472ead3b0a8a90ea297578b2bef5eeaeac61f",
+   "sha256": "1iji73d9rmgp1sz6v76p7nk7hrbywsc20c0csglyfpi2gqkrk8rl"
   }
  },
  {
@@ -94182,11 +94182,11 @@
   "repo": "tarides/ocaml-eglot",
   "unstable": {
    "version": [
-    20261127,
-    1142
+    20261204,
+    909
    ],
-   "commit": "85da8cdadd243d1ae74bbb01099bd6e559fc59ce",
-   "sha256": "1ylqb4l9hhmzsahw70xqfnclapyrc2xx1gwsal9jqcxyq6al95qh"
+   "commit": "473fb8c252c5452cc590ed582511c8efe9b328c4",
+   "sha256": "1bjv77fb7dmkvhmwrpxgq7l0xna5lb0zd3fnf2cjwvb986ziwbh3"
   },
   "stable": {
    "version": [

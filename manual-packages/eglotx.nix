@@ -14,8 +14,8 @@ melpaBuild {
   src = fetchFromGitHub {
     owner = "cxa";
     repo = "eglotx";
-    rev = "1c4dc8a5dad33b001c4474878b5eaa011e79451e";
-    hash = "sha256-GG0HqmLt1pPM27lneEeu7TGfaMXNizESaKSlv8th5/M=";
+    rev = "9431b491916b8fe068962d10930a515a86fd4049";
+    hash = "sha256-s/kY0Darn9ysMqejGwQo1tmREofN7mThv3SmWVKjUdg=";
   };
 
   packageRequires = [

@@ -1,0 +1,208 @@
+#!/usr/bin/env nix-shell
+#! nix-shell -i python3 -p python3 git nix
+
+import base64
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import urllib.request
+
+BASE_URL = "https://etaf.top/packages/"
+ARCHIVE_URL = BASE_URL + "archive-contents"
+SCRIPT_DIR = Path(__file__).resolve().parent
+OUTPUT_FILE = SCRIPT_DIR / "etaf-generated.nix"
+NATIVE_SRC_FILE = SCRIPT_DIR / "native-src.json"
+
+
+def tokenize(text: str):
+    token_re = re.compile(
+        r'\s*(?:'
+        r'(?P<lpar>\()|'
+        r'(?P<rpar>\))|'
+        r'(?P<lbrk>\[)|'
+        r'(?P<rbrk>\])|'
+        r'(?P<str>"(?:\\.|[^"\\])*")|'
+        r'(?P<dot>\.(?=\s))|'
+        r'(?P<sym>[^\s()\[\]"]+)'
+        r')'
+    )
+    pos = 0
+    while pos < len(text):
+        m = token_re.match(text, pos)
+        if not m:
+            if text[pos:].strip() == "":
+                break
+            raise ValueError(f"Unexpected token at {pos}: {text[pos:pos+40]!r}")
+        pos = m.end()
+        kind = m.lastgroup
+        yield (kind, m.group(kind))
+
+
+def parse_sexp(tokens, idx=0):
+    kind, val = tokens[idx]
+    idx += 1
+    if kind == "lpar":
+        items = []
+        dotted = False
+        while tokens[idx][0] != "rpar":
+            if tokens[idx][0] == "dot":
+                dotted = True
+                idx += 1
+                continue
+            item, idx = parse_sexp(tokens, idx)
+            items.append(item)
+        return ("list", items, dotted), idx + 1
+    if kind == "lbrk":
+        items = []
+        while tokens[idx][0] != "rbrk":
+            item, idx = parse_sexp(tokens, idx)
+            items.append(item)
+        return ("vec", items), idx + 1
+    if kind == "str":
+        return ("str", bytes(val[1:-1], "utf-8").decode("unicode_escape")), idx
+    if kind == "sym":
+        return ("sym", val), idx
+    raise ValueError(f"Unexpected token at {idx - 1}: {(kind, val)}")
+
+
+def load_existing_hashes(path: Path) -> dict[str, str]:
+    if not path.exists():
+        return {}
+    content = path.read_text(encoding="utf-8")
+    return {
+        m.group(1): m.group(2)
+        for m in re.finditer(
+            r'url\s*=\s*"([^"]+)";\s*\n\s*hash\s*=\s*"([^"]+)";', content
+        )
+    }
+
+
+def fetch_sri_hash(url: str) -> str:
+    with urllib.request.urlopen(url) as resp:
+        data = resp.read()
+    digest = hashlib.sha256(data).digest()
+    return "sha256-" + base64.b64encode(digest).decode("ascii")
+
+
+def nix_escape(s: str) -> str:
+    return s.replace("\\", "\\\\").replace('"', '\\"').replace("${", "\\${")
+
+
+def update_native_src():
+    current = (
+        json.loads(NATIVE_SRC_FILE.read_text(encoding="utf-8"))
+        if NATIVE_SRC_FILE.exists()
+        else {"owner": "emacs-taf", "repo": "etaf", "rev": "", "hash": ""}
+    )
+    owner, repo = current["owner"], current["repo"]
+    out = subprocess.check_output(
+        ["git", "ls-remote", f"https://github.com/{owner}/{repo}.git", "HEAD"],
+        text=True,
+    )
+    rev = out.split()[0]
+    if rev == current.get("rev") and current.get("hash"):
+        return
+    prefetch = json.loads(
+        subprocess.check_output(
+            [
+                "nix",
+                "store",
+                "prefetch-file",
+                "--unpack",
+                "--json",
+                f"https://github.com/{owner}/{repo}/archive/{rev}.tar.gz",
+            ],
+            text=True,
+        )
+    )
+    current["rev"] = rev
+    current["hash"] = prefetch["hash"]
+    NATIVE_SRC_FILE.write_text(json.dumps(current, indent=2) + "\n", encoding="utf-8")
+    print(f"Updated {NATIVE_SRC_FILE} to {rev}")
+
+
+def main():
+    existing_hashes = load_existing_hashes(OUTPUT_FILE)
+    with urllib.request.urlopen(ARCHIVE_URL) as resp:
+        raw = resp.read().decode("utf-8")
+
+    root, _ = parse_sexp(list(tokenize(raw)))
+    assert root[0] == "list"
+    entries = root[1][1:]  # skip archive format version (1 ...)
+
+    parsed = []
+    urls_to_fetch = []
+    for entry in entries:
+        assert entry[0] == "list" and len(entry[1]) == 2
+        name = entry[1][0][1]
+        vec = entry[1][1]
+        assert vec[0] == "vec"
+        v_list, deps_node, desc_node, kind_node = vec[1][:4]
+
+        version = ".".join(x[1] for x in v_list[1])
+        desc = desc_node[1]
+        ext = "tar" if kind_node[1] == "tar" else "el"
+        url = f"{BASE_URL}{name}-{version}.{ext}"
+
+        deps = []
+        if deps_node[0] == "list":
+            for dep in deps_node[1]:
+                dep_name = dep[1][0][1]
+                if dep_name != "emacs":
+                    deps.append(dep_name)
+
+        if url not in existing_hashes:
+            urls_to_fetch.append(url)
+        parsed.append((name, version, url, sorted(set(deps)), desc))
+
+    if urls_to_fetch:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            fetched = dict(zip(urls_to_fetch, pool.map(fetch_sri_hash, urls_to_fetch)))
+        existing_hashes.update(fetched)
+
+    parsed.sort(key=lambda x: x[0])
+
+    lines = ["{ callPackage }:", "{"]
+    for name, version, url, deps, desc in parsed:
+        sri = existing_hashes[url]
+        args = ["elpaBuild", "fetchurl", "lib"] + deps
+        lines.append(f"  {name} = callPackage (")
+        lines.append("    {")
+        for arg in args:
+            lines.append(f"      {arg},")
+        lines.append("    }:")
+        lines.append("    elpaBuild {")
+        lines.append(f'      pname = "{name}";')
+        lines.append(f'      ename = "{name}";')
+        lines.append(f'      version = "{version}";')
+        lines.append("      src = fetchurl {")
+        lines.append(f'        url = "{url}";')
+        lines.append(f'        hash = "{sri}";')
+        lines.append("      };")
+        if deps:
+            lines.append("      packageRequires = [")
+            for dep in deps:
+                lines.append(f"        {dep}")
+            lines.append("      ];")
+        else:
+            lines.append("      packageRequires = [ ];")
+        lines.append("      meta = {")
+        lines.append(f'        description = "{nix_escape(desc)}";')
+        lines.append('        homepage = "https://etaf.top";')
+        lines.append("        license = lib.licenses.gpl3Plus;")
+        lines.append("      };")
+        lines.append("    }")
+        lines.append("  ) { };")
+    lines.append("}")
+    lines.append("")
+
+    OUTPUT_FILE.write_text("\n".join(lines), encoding="utf-8")
+    print(f"Wrote {len(parsed)} packages to {OUTPUT_FILE}")
+    update_native_src()
+
+
+if __name__ == "__main__":
+    main()

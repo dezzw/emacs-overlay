@@ -46,19 +46,25 @@ self: super:
             generated = ../repos/nongnu/nongnu-generated.nix;
           };
 
+          etafPackages = import ../repos/etaf {
+            inherit self emacs eself;
+          };
+
           archivePackages =
             elpaDevelPackages
             // elpaPackages
             // nongnuDevelPackages
             // nongnuPackages
             // melpaStablePackages
-            // melpaPackages;
+            // melpaPackages
+            // etafPackages;
 
         in
           (esuper.override {
             inherit melpaStablePackages melpaPackages elpaDevelPackages elpaPackages
               nongnuDevelPackages nongnuPackages;
           })
+          // { inherit etafPackages; }
           // archivePackages
 
     )

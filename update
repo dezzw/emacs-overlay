@@ -16,6 +16,7 @@ Examples:
   ./update melpa
   ./update elpa
   ./update nongnu
+  ./update etaf
   ./update fromElisp
 EOF
 }

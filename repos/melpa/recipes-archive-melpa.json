@@ -2222,15 +2222,15 @@
   "repo": "xenodium/agent-shell",
   "unstable": {
    "version": [
-    20261214,
-    802
+    20261216,
+    1042
    ],
    "deps": [
     "acp",
     "shell-maker"
    ],
-   "commit": "220d618d05ef123502224b6ead87f08afe2fbd2d",
-   "sha256": "1lfsab7b2v0lcybmqy3d5hms9ghpxyq00qisalcbg4svqwqm7sp6"
+   "commit": "0aebbb447d14956221817b0c07356b654de2e755",
+   "sha256": "1sw1x0ddbhzxrpwf0vrczd8822ck6cwn9fzpzaphgwkc749ccxvw"
   },
   "stable": {
    "version": [
@@ -2519,15 +2519,15 @@
   "repo": "tninja/ai-code-interface.el",
   "unstable": {
    "version": [
-    20261214,
-    255
+    20261216,
+    532
    ],
    "deps": [
     "magit",
     "transient"
    ],
-   "commit": "ba0e25c383b78029bd23869b620da44361ad25ea",
-   "sha256": "1zww4jcfcblybj0yy4rab9y4gi13ibl01nmx63k4kc3bd4y5nsp2"
+   "commit": "7d38e2ab393e8a435d0130f7c954d25219f9e538",
+   "sha256": "18g8viakp10m7rfrrr43k1a0s48kqxgq2ypwzr8sgl8knkrjrcny"
   },
   "stable": {
    "version": [
@@ -14039,26 +14039,26 @@
   "repo": "LuciusChen/chirp",
   "unstable": {
    "version": [
-    20261215,
-    708
+    20261216,
+    724
    ],
    "deps": [
     "transient"
    ],
-   "commit": "d9a17918699a23ef940e0fec1138a6681e8d7d99",
-   "sha256": "0clk7i5mfb2qhcccr8znsfkw6s8s1ssnywrafh8fzpvsqj73f8l9"
+   "commit": "8461f6e88726d2c792b58c2d9ca2c16f7d5b4aa6",
+   "sha256": "13k4imykbvks7xhdrngg302imywqbcvkm1l3a8xvanlcwp37hdag"
   },
   "stable": {
    "version": [
     0,
-    2,
+    3,
     0
    ],
    "deps": [
     "transient"
    ],
-   "commit": "ea3c6e89fe7e02d10f3e94104070dda3a9562f09",
-   "sha256": "1jxjbb0ly7rns6bp8lr6cnc7f2bcmy4762dmhnch5fx2kdhanim3"
+   "commit": "8461f6e88726d2c792b58c2d9ca2c16f7d5b4aa6",
+   "sha256": "13k4imykbvks7xhdrngg302imywqbcvkm1l3a8xvanlcwp37hdag"
   }
  },
  {
@@ -14364,8 +14364,8 @@
   "repo": "clojure-emacs/cider",
   "unstable": {
    "version": [
-    20261212,
-    1149
+    20261216,
+    912
    ],
    "deps": [
     "clojure-mode",
@@ -14377,8 +14377,8 @@
     "spinner",
     "transient"
    ],
-   "commit": "e36f9a7c2e1931fd829b976bccb74fc3907a4917",
-   "sha256": "02jazc82q40pnhi83di846k1rd1srf14gm703yrbmms43pz2l26b"
+   "commit": "081a04656bf2a36a4a9147ef7e995fdebdc540a5",
+   "sha256": "1zmb929f0kpc41rzaaxxgsf0n1jhpnh0yy1xf5rrx2qzil895bay"
   },
   "stable": {
    "version": [
@@ -16198,14 +16198,14 @@
   "repo": "LuciusChen/clutch",
   "unstable": {
    "version": [
-    20261214,
-    1334
+    20261216,
+    712
    ],
    "deps": [
     "transient"
    ],
-   "commit": "9db4f47ea9cd597ced36cf2c4c4cc3f1fa47561a",
-   "sha256": "0ap1fxbx5y5qlml7q7715z7hd5lp2fhznl0wyfysb368q1qiz7hv"
+   "commit": "b11a696595552bf766a5b1652fbb9568d68b5f14",
+   "sha256": "0l075g0qw4yxp4cvyvlfmixslhby9ail9wxc8hidpkapy2pd82ms"
   },
   "stable": {
    "version": [
@@ -21248,8 +21248,8 @@
   "repo": "copilot-emacs/copilot.el",
   "unstable": {
    "version": [
-    20261214,
-    956
+    20261216,
+    834
    ],
    "deps": [
     "compat",
@@ -21257,8 +21257,8 @@
     "jsonrpc",
     "track-changes"
    ],
-   "commit": "dbd5f49bd7d309cc9356eb6fa5139936bad8c9cf",
-   "sha256": "1h7lglgnahs7zhfw5pw6k90xggdvgfrhm487hmk42dz66lyf9bq8"
+   "commit": "aaaf9add9fc617a8426c20523335db084d131ed3",
+   "sha256": "1mm1r9ljlq4dy0nfrsfpa5hvnwihiyj4zw32jf0jibgcp991s2dk"
   },
   "stable": {
    "version": [
@@ -44345,14 +44345,14 @@
   "repo": "Anoncheg1/firstly-search",
   "unstable": {
    "version": [
-    20261208,
-    929
+    20261216,
+    1156
    ],
    "deps": [
     "compat"
    ],
-   "commit": "f2bd6c4b9868b47dffa8d9a18ebb34cbcb5ab6bc",
-   "sha256": "0fs3jkzaxxwp88i1b8m376k9n6y27wclvpv09fzmbgl5z39swlqs"
+   "commit": "f7539fd6fe5b49fc6325c8ceaebf5cad381879f6",
+   "sha256": "08vwlhdqgpkwx3nc41z444d4aa0cc4jvr8s564xa2hgdzcbq20v3"
   },
   "stable": {
    "version": [
@@ -56830,15 +56830,15 @@
   "repo": "karthink/gptel",
   "unstable": {
    "version": [
-    20261130,
-    24
+    20261216,
+    559
    ],
    "deps": [
     "compat",
     "transient"
    ],
-   "commit": "9fdb9024906797dc650abe00d13305a2bf9bd88d",
-   "sha256": "0d4b1ajjjhkc37d73bjhn00si3n7mn8mqxwwg61wp4hj45758i9s"
+   "commit": "e514306afd19e698b8142656fd9413ccc86011ad",
+   "sha256": "1lkhx5w24smrpxyvy0irxgsdyi42jmd8n10bibcs930kxqn4lcwl"
   },
   "stable": {
    "version": [
@@ -76489,11 +76489,11 @@
   "repo": "conao3/lazy.el",
   "unstable": {
    "version": [
-    20261204,
-    337
+    20261216,
+    935
    ],
-   "commit": "372097bfcb9efe63dfd52696c01b7d2acfe2dd64",
-   "sha256": "0ig1ygwbvsgcg8jrx0mhxf5d1idfm9bk2md4sa1dfx8spw8jb3r9"
+   "commit": "d8c4d29b21669e3ee385d9b4c6b751dc7213354d",
+   "sha256": "1j3k7hc9szk04g1k6rr1dk90fz6r1pl1h42qjgdn4zrfq8gjqq10"
   }
  },
  {
@@ -83899,11 +83899,11 @@
   "repo": "laurynas-biveinis/mcp-server-lib.el",
   "unstable": {
    "version": [
-    20261215,
-    858
+    20261216,
+    712
    ],
-   "commit": "1102c991ce66fe810e0d986fb1d7b2acd03432bf",
-   "sha256": "06adrq1kw0if1z5zmw8qiblpw47wy2iqx77rk7k4h435260ynbxa"
+   "commit": "6312629716b1db84636c82d4dbff932f50172b7c",
+   "sha256": "0xqsl01i33fagkj3ljmbdv1l9az4cs59dr15ff2vb8p97sax2phj"
   },
   "stable": {
    "version": [
@@ -84115,11 +84115,11 @@
   "repo": "ideasman42/emacs-meep",
   "unstable": {
    "version": [
-    20261127,
-    928
+    20261215,
+    2342
    ],
-   "commit": "2fea20acf0c25bb4ece42d08001b682b19aafafe",
-   "sha256": "1d5cgpv4rci3rsljl7g3l1zflcpx3dchi108hrsm84xg64p9himk"
+   "commit": "5e98148de6c2c77dacfd2a214b34e13ab16c98fd",
+   "sha256": "1pj4k3wdpnqzgms9x7zkc6iw9i4fph7h4x20gc6hm7ddcgad50mv"
   }
  },
  {
@@ -84584,11 +84584,11 @@
   "url": "https://git.andros.dev/andros/meshmonitor-chat.el.git",
   "unstable": {
    "version": [
-    20261110,
-    1529
+    20261216,
+    957
    ],
-   "commit": "ede5d836f22954feeac90f6719f758e8993ff418",
-   "sha256": "09rygp2ix6f03ka9hrnbgs8126278ma01q64irkd9952g8hdpcpb"
+   "commit": "e1447bda5b804f01b8117d977b7b0be6090a57d0",
+   "sha256": "00wdrhjhbqzyw96jsag80vz7h7pn78b7bdq6873qc4bf21yw0zcr"
   }
  },
  {
@@ -87851,11 +87851,11 @@
   "repo": "laurynas-biveinis/mu4e-autotask",
   "unstable": {
    "version": [
-    20261122,
-    1331
+    20261216,
+    636
    ],
-   "commit": "67ce827d9ba6ba549c0981c04557b2037642aa46",
-   "sha256": "1qmnl3bg33w2lqblh3vpfzmvvngljy5515489jfzsky00pjcqd9q"
+   "commit": "a28256984cff1d783f1dcf14d103c0e67520e2e6",
+   "sha256": "0lwjcn1b9dp9l1x7izsq5a8c88bqsn4wxi2f8a49pzl0rinfnm6g"
   },
   "stable": {
    "version": [
@@ -101253,13 +101253,13 @@
   "unstable": {
    "version": [
     20261216,
-    124
+    208
    ],
    "deps": [
     "dash"
    ],
-   "commit": "6289f5ca028b6525bb6ee05c501691b5e8e9aaf4",
-   "sha256": "1x2qd1pjqpbssj5j6q3r8nrx874i1w6a6rd05kbl3y0nxpnmz3kb"
+   "commit": "b265c650a947ffc9fd8d21e81aefcbf9dba8513e",
+   "sha256": "10q0gww9crs4x96s0zgpnrxvsa2zqjc3svvfw7k5l7vpai5i0fjh"
   }
  },
  {
@@ -103126,14 +103126,14 @@
   "repo": "jamescherti/outline-indent.el",
   "unstable": {
    "version": [
-    20261214,
-    1406
+    20261216,
+    242
    ],
    "deps": [
     "kirigami"
    ],
-   "commit": "10e3bf89907db69fd44f28796eb68130a237e73b",
-   "sha256": "1picvilr4apgfjy7rld227hf3s3wzh9kcwdahczazknprca3dwhm"
+   "commit": "fe5d5b275f388b12e2370bdc650e57ab3fec0cb8",
+   "sha256": "04dr89i0kyzk8m7s81ik87i9lsavbv0i4fj5v4c3y49q7n6zpgn2"
   },
   "stable": {
    "version": [
@@ -137943,25 +137943,19 @@
   "repo": "davep/uptimes.el",
   "unstable": {
    "version": [
-    20231015,
-    1458
+    20261216,
+    1007
    ],
-   "deps": [
-    "cl-lib"
-   ],
-   "commit": "84407aba479117344080ebf373e3e9186a96f05c",
-   "sha256": "1q88n13l873397gibfgzj68winnhfw9xfwa4qdlrp57dm09blgbv"
+   "commit": "f8c669b821df86acc610960392757fa207879358",
+   "sha256": "1qiz8jkcqph658spr743xwkhdxaw86widnjqx8y45qndn0vfgiwp"
   },
   "stable": {
    "version": [
     3,
-    8
+    9
    ],
-   "deps": [
-    "cl-lib"
-   ],
-   "commit": "29ae6585eeed5a00719b2e52f5ae1082087c1778",
-   "sha256": "0njpgw4is5lbv499jpc9c987yfvr6srhcmvg6wl631kpv0h8q9a9"
+   "commit": "f8c669b821df86acc610960392757fa207879358",
+   "sha256": "1qiz8jkcqph658spr743xwkhdxaw86widnjqx8y45qndn0vfgiwp"
   }
  },
  {

@@ -10,7 +10,7 @@ melpaBuild {
   src = fetchFromGitHub {
     owner = "LuciusChen";
     repo = "blame-reveal";
-    rev = "7645a1f49c9b716ab5e0edaabe2f76b328af4ea0";
-    hash = "sha256-DFfyd9zGs9FhEoER9j3Gcavut0Gp5omCUbIM9aIdwio=";
+    rev = "2c46e6ac7cb72065fc4af0e38c86b086b0eb4029";
+    hash = "sha256-arpwWbTREa28YTr+63ppT0s5gHjrERiY9h93M76rgzg=";
   };
 }

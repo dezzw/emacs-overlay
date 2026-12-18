@@ -10,7 +10,7 @@ melpaBuild {
   src = fetchFromGitHub {
     owner = "cashmeredev";
     repo = "kitty-graphics.el";
-    rev = "7f3a3a187d01e464920248651bccd6094bdd8bf5";
-    hash = "sha256-coi/HAZ6GGzf1W2vsmW/X5m3iSXylZ9FHD2zScdnwug=";
+    rev = "e9f3590da727ae17fa603a53c019b04bd31e46a1";
+    hash = "sha256-PKQ5l5OP9ceA2pu5ARHB/tN2HwJ7LUBd8gGHkKgmx1I=";
   };
 }

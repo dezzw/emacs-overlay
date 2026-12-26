@@ -34166,14 +34166,14 @@
   "repo": "rnadler/elfeed-curate",
   "unstable": {
    "version": [
-    20260322,
-    2137
+    20261226,
+    4
    ],
    "deps": [
     "elfeed"
    ],
-   "commit": "e56c24eda719f0c827955ae555bce702e1c74db0",
-   "sha256": "0qg21i4r7mxzyhvrph2n4qpwynyhg7163m2gxw9wqivnzqv8176r"
+   "commit": "20b9f73a9208df1b453c758bed76b702a633fe8f",
+   "sha256": "1kpavsxl15r2bkf31jicibyr5rhjzykm9l5mhmz62d332c7ziy0k"
   },
   "stable": {
    "version": [
@@ -76900,16 +76900,16 @@
   "repo": "conao3/leaf-manager.el",
   "unstable": {
    "version": [
-    20261225,
-    911
+    20261226,
+    201
    ],
    "deps": [
     "leaf",
     "leaf-convert",
     "ppp"
    ],
-   "commit": "663e674298b91c4fd29caeba291e7b55bf7113ce",
-   "sha256": "172yn18wia0aw7axna4w3hzd7zri3i04rnf0xcfzwapi39i15y0s"
+   "commit": "95151158841b51f5f9a8d57cf5d272a31fb4cd43",
+   "sha256": "18kv898rgmg3mvfsv5khndd71fak25ibv6h8pdivw2lkss5cs643"
   },
   "stable": {
    "version": [
@@ -92221,20 +92221,20 @@
   "repo": "kn66/nucleo-completion.el",
   "unstable": {
    "version": [
-    20261225,
-    1352
+    20261226,
+    157
    ],
-   "commit": "7aa2acf52b33c8b45447000027159b0efeb887a5",
-   "sha256": "1516jibvpnydwcqaz7m68ady3rbn971wjbmixr8j26n8227fjnqa"
+   "commit": "fec6f678e580d0d3ca82d933611a998c811a436d",
+   "sha256": "02x13lhidb9yw7kh0f3746vx03raq7s07cdv57qsgl90xczy57aq"
   },
   "stable": {
    "version": [
     0,
     1,
-    24
+    25
    ],
-   "commit": "bd28ce824b0c428e7d7f6690119b1c7fdf3335b3",
-   "sha256": "0xakwnxcdfdnyyqw586s0xjfbp41kv19kcax5m4xylcpfkz4nr6b"
+   "commit": "68b2c6e24d1559c8ece4e38b50dd743a3fd81a59",
+   "sha256": "0p74m2n0xyv9xflq8v2waxd8w1yr5gab1gnid9078cz50mqa2ddi"
   }
  },
  {

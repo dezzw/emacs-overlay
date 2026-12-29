@@ -13,8 +13,8 @@ melpaBuild {
   src = fetchFromGitHub {
     owner = "dezzw";
     repo = "agent-shell";
-    rev = "5a28873e4ac47c117b1fb3e148fe4c324b59726e";
-    hash = "sha256-8z0tn3FRsmJ5s8NgL6nnl2rpLZ2zYRmT0/pyPJnWKC8=";
+    rev = "2e45852180badfa4ee41128b72450dbc615236f5";
+    hash = "sha256-8dGUeW4A9TeNsbOABhVikqdS3BeCmWCsrd2LmuTKixI=";
   };
 
   packageRequires = [

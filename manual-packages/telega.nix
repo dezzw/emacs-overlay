@@ -27,8 +27,8 @@ let
     src = fetchFromGitHub {
       owner = "tdlib";
       repo = "td";
-      rev = "61f2c63ee8aa0020f00d1d937b3eefb47a466767";
-      hash = "sha256-Xh10A3HUl7busgYgPEIOsDgHEAjcr0gGMNT0Zy+2CBw=";
+      rev = "9a39f2e94e80979bd874e115c1052b59135afceb";
+      hash = "sha256-pP/97d0FZFs5mOhjg7D8dkIhSmipfWjpD21j7CsHJEg=";
     };
     preConfigure = ''
       rm -rf build

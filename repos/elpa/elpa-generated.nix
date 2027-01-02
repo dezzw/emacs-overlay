@@ -527,10 +527,10 @@
     elpaBuild {
       pname = "auth-source-xoauth2-plugin";
       ename = "auth-source-xoauth2-plugin";
-      version = "0.5";
+      version = "0.6";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/auth-source-xoauth2-plugin-0.5.tar";
-        sha256 = "00xf62rkkj47gsi8f15h9g3z0i5358warn4yr3kn9c41cgmsa00m";
+        url = "https://elpa.gnu.org/packages/auth-source-xoauth2-plugin-0.6.tar";
+        sha256 = "1kba6gpi53qk0ksl8snbc4bknyg5crv38rdlpgjw3s3py6f2a2ih";
       };
       packageRequires = [ oauth2 ];
       meta = {
@@ -3130,10 +3130,10 @@
     elpaBuild {
       pname = "elisa";
       ename = "elisa";
-      version = "1.2.0";
+      version = "1.2.1";
       src = fetchurl {
-        url = "https://elpa.gnu.org/packages/elisa-1.2.0.tar";
-        sha256 = "03rplrid33hln043746ya9hvj6h5cv1nl115zvi0pwxm6cbiyhd1";
+        url = "https://elpa.gnu.org/packages/elisa-1.2.1.tar";
+        sha256 = "0zv577xrzqn2rx2d53dl2103vv3n78ag4nrifdlhk4p8yybwvg80";
       };
       packageRequires = [
         async

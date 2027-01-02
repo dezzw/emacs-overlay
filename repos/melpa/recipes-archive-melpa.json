@@ -8680,11 +8680,11 @@
   "repo": "kristjoc/bible-gateway",
   "unstable": {
    "version": [
-    20261130,
-    905
+    20270102,
+    1943
    ],
-   "commit": "e53543a5aa7eba3ece0e0303e487d61177e443ca",
-   "sha256": "027v1sqgghdgvf4zfx3z2yjxvmwiag973pxkx010bbf1n8va3c0p"
+   "commit": "d45e712ba4e89a51122b1d82b35ef04ab6d5c35c",
+   "sha256": "1gkc8zfxzjdrzbpj5kmq7ywa9v3dzkd8avl660c3p94ic2ikkvnc"
   },
   "stable": {
    "version": [
@@ -14394,7 +14394,7 @@
   "unstable": {
    "version": [
     20270102,
-    835
+    1121
    ],
    "deps": [
     "clojure-mode",
@@ -14406,8 +14406,8 @@
     "spinner",
     "transient"
    ],
-   "commit": "2197929940eb31b2d43571fcf075047380b93867",
-   "sha256": "11a2q6f05008cykkg6q1110iz27sryp3r5cx2nyhlgn5aiimzbzw"
+   "commit": "a8fd800d870e4508e879c515a0fcf73c874dd38d",
+   "sha256": "0srcpwrzdgqx1isnnv2jg204cjaz050pa7djnl2g73v05sdgzmgq"
   },
   "stable": {
    "version": [
@@ -62974,27 +62974,27 @@
   "unstable": {
    "version": [
     20270102,
-    337
+    1115
    ],
    "deps": [
     "helm",
     "request"
    ],
-   "commit": "c48cc47a57350020cd947ca37f94b5fe18ef03f0",
-   "sha256": "0825qj5sxwj54c6h5c4fxvk55rs68wy05z8c2hs7hkvflv4r6c4p"
+   "commit": "db792936bc40c957f34c9d288c557c255d6ecab1",
+   "sha256": "1jpif6ajnpj5j8vqhhz5k9snb2xpl4r09k5n1cyihpldqvxa5s30"
   },
   "stable": {
    "version": [
     0,
-    2,
-    1
+    3,
+    0
    ],
    "deps": [
     "helm",
     "request"
    ],
-   "commit": "ebfe81d19c3d4b84564c38add1093e5b71d72c2e",
-   "sha256": "1r5v3bmpy7b82zjdqhdfk20r4j478il8h2dvv88i5h3y28sfqg0h"
+   "commit": "db792936bc40c957f34c9d288c557c255d6ecab1",
+   "sha256": "1jpif6ajnpj5j8vqhhz5k9snb2xpl4r09k5n1cyihpldqvxa5s30"
   }
  },
  {
@@ -84353,10 +84353,10 @@
   "unstable": {
    "version": [
     20270102,
-    933
+    1044
    ],
-   "commit": "f131f7ab9e6edccdcbe2edcd4d1899ffa517b620",
-   "sha256": "0gli6mnrfx5jcnh677icik6zr5mzrgn1ap3cgg152f0krg152xnw"
+   "commit": "4dd69dffcbd7714dccbc19243100da148a8ae5a6",
+   "sha256": "10b29r3v9ld5mff2cs4h3mksk8b6c4w96vfn6fxcs11cgxldb98l"
   }
  },
  {
@@ -98642,15 +98642,15 @@
   "url": "https://repo.or.cz/org-link-beautify.git",
   "unstable": {
    "version": [
-    20261127,
-    345
+    20270102,
+    1412
    ],
    "deps": [
     "nerd-icons",
     "qrencode"
    ],
-   "commit": "7fc1502ddee1dc613b532e1e85b08e35db1b566d",
-   "sha256": "1i6g79pk4s9i3h38b04pv6xvdi96nfbx3ldkynw6p0g7kb5xy22l"
+   "commit": "224f490145a1e92e469f95e7723f2436ae96ce9c",
+   "sha256": "1v1ha5qzn1406ix7sik8pg7777ycvs6ihbm7l80nsi9jjg84bzh4"
   },
   "stable": {
    "version": [
@@ -133174,15 +133174,15 @@
   "repo": "polhuang/ticktick.el",
   "unstable": {
    "version": [
-    20261229,
-    51
+    20270102,
+    1237
    ],
    "deps": [
     "request",
     "simple-httpd"
    ],
-   "commit": "938d5ca869228f05de1827412bf265c1f5c4bf74",
-   "sha256": "00nl2jg3p1r8d2h114x2ls8lx741y8v4a91vnp4f73890kdnf1y2"
+   "commit": "ef3479cc0ff03fd3428fb38f7805ed3a5fd3f9f0",
+   "sha256": "03pzvhq3mv2j73880pblfgwbrp9zpmpaw2sza0yls0q8ph77iiyx"
   },
   "stable": {
    "version": [
@@ -135211,20 +135211,20 @@
   "repo": "shingo256/trashed",
   "unstable": {
    "version": [
-    20261103,
-    1218
+    20270102,
+    1530
    ],
-   "commit": "518fb5e15e27b80721d20e5095924bc110e0a131",
-   "sha256": "0h0jqwwrmrn16plyma7a7iscz7l3x6jsp57i3zh6h4kyy5bk80nl"
+   "commit": "4f700cd31a504441fb0b579aa1f0ad26c392444a",
+   "sha256": "0rsj8iyc0c378afph2cnhlhld6dad614y2dv798f7nlyv4rl2vfm"
   },
   "stable": {
    "version": [
     2,
     1,
-    6
+    7
    ],
-   "commit": "518fb5e15e27b80721d20e5095924bc110e0a131",
-   "sha256": "0h0jqwwrmrn16plyma7a7iscz7l3x6jsp57i3zh6h4kyy5bk80nl"
+   "commit": "4f700cd31a504441fb0b579aa1f0ad26c392444a",
+   "sha256": "0rsj8iyc0c378afph2cnhlhld6dad614y2dv798f7nlyv4rl2vfm"
   }
  },
  {
@@ -136161,10 +136161,10 @@
   "unstable": {
    "version": [
     20270102,
-    1100
+    1456
    ],
-   "commit": "e2590ae6f274a823607fdb85730d5fff0eee04c1",
-   "sha256": "05c6f65psp89h8fj9q64fq562gg4r9m0ark665yg4aim2ss9scfl"
+   "commit": "4c541aa3f119d0f3422dd4fe747fbf1fc874673e",
+   "sha256": "00x5bjawrgmzbpiymhdh1v8s4crcg1nzvf0b6nq2l75vfsdy3nr8"
   },
   "stable": {
    "version": [
@@ -136956,20 +136956,20 @@
   "repo": "hesampakdaman/typst-overlay",
   "unstable": {
    "version": [
-    20261228,
-    1022
+    20270102,
+    1454
    ],
-   "commit": "af6adda80be262f587d5bd7254915bf2e912c1a1",
-   "sha256": "1rq837fs64js59pvh8a6dfpx5r8bnx216vs5n0r20k4v80w2slqj"
+   "commit": "7072ef622699a96ef24128b161499925988802aa",
+   "sha256": "02031ifv3cis8wq02k57s95ra7sfcxmb2k5qfqj137bzbx113q5q"
   },
   "stable": {
    "version": [
     0,
-    10,
+    12,
     0
    ],
-   "commit": "55ee8f5ab6775e5a92774ef297f1340f2fbc0433",
-   "sha256": "1qnlb3qli00za3r7d6rrq94by7dj42ydgfsy74hlvbrygdgmrl4k"
+   "commit": "0b2fe212dcfddd7e13869733e92eff1f1800e681",
+   "sha256": "073jpgpaxr9knxw7gdrndv46abj289hz2vm1l8iih73k7z83ls4v"
   }
  },
  {

@@ -643,10 +643,10 @@
     elpaBuild {
       pname = "cider";
       ename = "cider";
-      version = "2.1.0snapshot0.20270101.299";
+      version = "2.1.0snapshot0.20270102.302";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20270101.299.tar";
-        sha256 = "1sj09aypm32kwan1ma6fj84y3lmzg7xik2qb1fpziynxjkaz4rb5";
+        url = "https://elpa.nongnu.org/nongnu-devel/cider-2.1.0snapshot0.20270102.302.tar";
+        sha256 = "1fjylfdr89nv58lyi8n563zxavxn6vgvipdr26xc6waxmrgiizwi";
       };
       packageRequires = [
         clojure-mode
@@ -2373,10 +2373,10 @@
     elpaBuild {
       pname = "geiser";
       ename = "geiser";
-      version = "0.33.2.0.20261017.3";
+      version = "0.33.2.0.20261231.4";
       src = fetchurl {
-        url = "https://elpa.nongnu.org/nongnu-devel/geiser-0.33.2.0.20261017.3.tar";
-        sha256 = "1d3yqgmp7rvj9m8r0ba7sai07vfrrlqz0qa2cmdzxh4xf4hx1kdq";
+        url = "https://elpa.nongnu.org/nongnu-devel/geiser-0.33.2.0.20261231.4.tar";
+        sha256 = "1ir48jk72k2kzgalq3gccwy9jqk5vf6pf8awn7r0wmd62qr1garj";
       };
       packageRequires = [ project ];
       meta = {
